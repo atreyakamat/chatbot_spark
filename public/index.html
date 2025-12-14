@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ActionBot Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-content">
+        <h1>Platform Dashboard</h1>
+        <p>This is your main application. The bot lives in the corner.</p>
+    </div>
+
+    <!-- Chat Widget Container -->
+    <div id="chat-widget">
+        <div id="chat-window" class="hidden">
+            <div class="chat-header">
+                <span>ActionBot</span>
+                <button id="close-chat">×</button>
+            </div>
+            <div id="chat-messages">
+                <div class="message bot">Hello! I can help you generate a resume, view credentials, or check your profile.</div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="user-input" placeholder="Type your request...">
+                <button id="send-btn">➤</button>
+            </div>
+            <div class="quick-actions">
+                <button onclick="sendQuick('Generate my resume')">📄 Resume</button>
+                <button onclick="sendQuick('Show credentials')">🎓 Creds</button>
+            </div>
+        </div>
+        <button id="chat-toggle-btn">💬</button>
+    </div>
+
+    <script src="chatWidget.js"></script>
+</body>
+</html>
